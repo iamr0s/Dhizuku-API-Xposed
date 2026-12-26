@@ -1,6 +1,6 @@
 [versions]
 agp = "8.13.2"
-dhizuku = "2.7.0"
+dhizuku = "2.9.0"
 xposed = "82"
 
 [plugins]
